@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "npx tsx scripts/generate-sitemap.mjs",
     "build": "next build",
     "export": "next export",
     "start": "next start",
