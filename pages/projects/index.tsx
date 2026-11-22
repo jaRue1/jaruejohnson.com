@@ -1,5 +1,6 @@
 import Head from "next/head"
 import Link from "next/link"
+import { SITE_URL, SITE_NAME, SITE_IMAGE } from "../../data/seo"
 import { motion } from "framer-motion"
 import {
   FiUsers,
@@ -270,11 +271,19 @@ export default function Projects() {
   return (
     <>
       <Head>
-        <title>Projects - Jarue Johnson</title>
+        <title>Projects - {SITE_NAME}</title>
         <meta
           name="description"
-          content="Jarue Johnson's project timeline and portfolio"
+          content="Project timeline and portfolio: AI tooling, cloud platforms, full-stack applications, and open-source work."
         />
+        <link rel="canonical" href={`${SITE_URL}/projects/`} />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={`Projects - ${SITE_NAME}`} />
+        <meta property="og:description" content="Project timeline and portfolio: AI tooling, cloud platforms, full-stack applications, and open-source work." />
+        <meta property="og:url" content={`${SITE_URL}/projects/`} />
+        <meta property="og:site_name" content={SITE_NAME} />
+        <meta property="og:image" content={SITE_IMAGE} />
+        <meta name="twitter:card" content="summary" />
         <link rel="icon" href="/favicon.png" />
       </Head>
 

@@ -1,6 +1,7 @@
 import Head from "next/head"
 import Link from "next/link"
 import { GetStaticPaths, GetStaticProps } from "next"
+import { SITE_URL, SITE_NAME, SITE_IMAGE } from "../../data/seo"
 import { motion } from "framer-motion"
 import { FiUsers, FiCode, FiCloud, FiMonitor, FiExternalLink, FiArrowLeft, FiCalendar, FiUser, FiTarget } from "react-icons/fi"
 
@@ -259,8 +260,16 @@ export default function ProjectPage({ project }: ProjectPageProps) {
   return (
     <>
       <Head>
-        <title>{project.title} - Jarue Johnson</title>
+        <title>{project.title} - {SITE_NAME}</title>
         <meta name="description" content={project.description} />
+        <link rel="canonical" href={`${SITE_URL}/projects/${project.id}/`} />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={`${project.title} - ${SITE_NAME}`} />
+        <meta property="og:description" content={project.description} />
+        <meta property="og:url" content={`${SITE_URL}/projects/${project.id}/`} />
+        <meta property="og:site_name" content={SITE_NAME} />
+        <meta property="og:image" content={SITE_IMAGE} />
+        <meta name="twitter:card" content="summary" />
         <link rel="icon" href="/favicon.png" />
       </Head>
       
