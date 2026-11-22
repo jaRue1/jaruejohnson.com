@@ -5,6 +5,7 @@ import dynamic from "next/dynamic"
 import { motion } from "framer-motion"
 import { FiClock, FiArrowLeft, FiExternalLink } from "react-icons/fi"
 import { articles, Article } from "../../data/articles"
+import { SITE_URL, SITE_NAME, SITE_AUTHOR, SITE_IMAGE } from "../../data/seo"
 
 const NetworkTopologyDiagram = dynamic(
   () => import("../../components/diagrams/NetworkTopologyDiagram"),
@@ -248,9 +249,41 @@ export default function ArticlePage({ article }: ArticlePageProps) {
   return (
     <>
       <Head>
-        <title>{article.title} - Jarue Johnson</title>
+        <title>{article.title} - {SITE_NAME}</title>
         <meta name="description" content={article.excerpt} />
+        <link rel="canonical" href={`${SITE_URL}/blog/${article.slug}/`} />
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content={article.title} />
+        <meta property="og:description" content={article.excerpt} />
+        <meta property="og:url" content={`${SITE_URL}/blog/${article.slug}/`} />
+        <meta property="og:site_name" content={SITE_NAME} />
+        <meta property="og:image" content={SITE_IMAGE} />
+        <meta property="article:published_time" content={article.date} />
+        <meta property="article:author" content={SITE_AUTHOR} />
+        {article.tags.map((tag) => (
+          <meta property="article:tag" content={tag} key={tag} />
+        ))}
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content={article.title} />
+        <meta name="twitter:description" content={article.excerpt} />
+        <meta name="twitter:image" content={SITE_IMAGE} />
         <link rel="icon" href="/favicon.png" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Article",
+              headline: article.title,
+              description: article.excerpt,
+              author: { "@type": "Person", name: SITE_AUTHOR, url: SITE_URL },
+              datePublished: article.date,
+              publisher: { "@type": "Person", name: SITE_AUTHOR, url: SITE_URL },
+              url: `${SITE_URL}/blog/${article.slug}/`,
+              image: SITE_IMAGE,
+            }),
+          }}
+        />
       </Head>
 
       <main className="font-bodyFont w-full min-h-screen bg-gradient-to-br from-slate-900 via-gray-900 to-slate-800 text-textLight overflow-x-hidden relative">
