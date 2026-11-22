@@ -4,6 +4,7 @@ import { motion } from "framer-motion"
 import { FiClock, FiExternalLink, FiArrowRight } from "react-icons/fi"
 import SectionTitle from "../../components/SectionTitle"
 import { articles } from "../../data/articles"
+import { SITE_URL, SITE_NAME, SITE_IMAGE, SITE_DESCRIPTION } from "../../data/seo"
 
 export default function Blog() {
   const sortedArticles = [...articles].sort((a, b) => b.date.localeCompare(a.date))
@@ -11,11 +12,21 @@ export default function Blog() {
   return (
     <>
       <Head>
-        <title>Writing - Jarue Johnson</title>
+        <title>Writing - {SITE_NAME}</title>
         <meta
           name="description"
-          content="Articles on software engineering, leadership, and building products - by Jarue Johnson."
+          content="Articles on software engineering, AI infrastructure, legacy codebases, and the craft of shipping software."
         />
+        <link rel="canonical" href={`${SITE_URL}/blog/`} />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={`Writing - ${SITE_NAME}`} />
+        <meta property="og:description" content="Articles on software engineering, AI infrastructure, legacy codebases, and the craft of shipping software." />
+        <meta property="og:url" content={`${SITE_URL}/blog/`} />
+        <meta property="og:site_name" content={SITE_NAME} />
+        <meta property="og:image" content={SITE_IMAGE} />
+        <meta name="twitter:card" content="summary" />
+        <meta name="twitter:title" content={`Writing - ${SITE_NAME}`} />
+        <meta name="twitter:description" content="Articles on software engineering, AI infrastructure, legacy codebases, and the craft of shipping software." />
         <link rel="icon" href="/favicon.png" />
       </Head>
 
