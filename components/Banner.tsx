@@ -3,9 +3,9 @@ import React from "react"
 import { motion } from "framer-motion"
 
 export default function Banner() {
-  const yearIStartedCoding = new Date(2019, 0, 1)
+  const yearIStartedInTech = new Date(2014, 0, 1)
   const yearNow = new Date()
-  const yearsOfCoding = yearNow.getFullYear() - yearIStartedCoding.getFullYear()
+  const yearsInTech = yearNow.getFullYear() - yearIStartedInTech.getFullYear()
   
   return (
     <section
@@ -57,8 +57,8 @@ export default function Banner() {
               transition={{ duration: 0.6, delay: 0.9 }}
               className="text-base md:max-w-[650px] text-textLight font-medium leading-relaxed"
             >
-              I'm a staff software engineer based in the United States with{" "}
-              <span className="text-textOrange font-semibold">{yearsOfCoding} years</span> of experience building web platforms, leading engineering teams, and shipping products at scale. From full-stack development to platform architecture, I focus on turning complex problems into clean, working software.{" "}
+              I'm a staff engineer based in the United States with{" "}
+              <span className="text-textOrange font-semibold">{yearsInTech} years</span> of experience building and deploying systems. From networking hardware to cloud infrastructure to full-stack platforms, I focus on turning complex problems into working software that ships.{" "}
               <a
                 href="https://www.linkedin.com/in/jarue-johnson-9a08241ab/"
                 target="_blank"
