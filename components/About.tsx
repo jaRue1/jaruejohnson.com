@@ -28,9 +28,13 @@ function About() {
     { name: "MongoDB", url: "https://www.mongodb.com" },
     { name: "Redis", url: "https://redis.io/" },
     { name: "Bash", url: "https://www.gnu.org/software/bash/manual/bash.html" },
+    { name: "PowerShell", url: "https://learn.microsoft.com/en-us/powershell/" },
     { name: "Docker", url: "https://www.docker.com/" },
-    { name: "Terraform", url: "https://developer.hashicorp.com/terraform?ajs_aid=bdf16eee-8a78-446d-ae45-a94dc4206ea1&product_intent=terraform" },
+    { name: "Kubernetes", url: "https://kubernetes.io/" },
+    { name: "Terraform", url: "https://developer.hashicorp.com/terraform" },
+    { name: "Azure", url: "https://azure.microsoft.com/" },
     { name: "Git", url: "https://git-scm.com/" },
+    { name: "NVIDIA DGX", url: "https://www.nvidia.com/en-us/data-center/dgx-spark/" },
   ]
 
   return (
@@ -106,10 +110,11 @@ function About() {
                 <span className="text-textOrange">
                   Born and raised in Florida.
                 </span>{" "}
-                I got into technology early, inspired by my dad who was an engineer
-                himself. What started as curiosity turned into a career that's taken
-                me from writing my first lines of code to leading engineering teams
-                and architecting platforms used by real businesses.
+                Got into technology at 16 through my father, a systems engineer.
+                Started as a network technician before writing a single line of
+                professional code. Five years of hands-on infrastructure work
+                (switches, routers, cabling, hardware diagnostics) built the
+                foundation that still shows up in how I think about systems today.
               </motion.p>
 
               <motion.p
@@ -119,13 +124,14 @@ function About() {
                 viewport={{ once: true }}
               >
                 <span className="text-textOrange">
-                  I care about building software that solves real problems.
+                  13 years across 8 industries.
                 </span>{" "}
-                Not code for the sake of code, but products that move the needle
-                for the people who use them. Whether it's building out AI
-                tooling for Cypher Learning, shipping a full-stack product
-                serving real businesses, or a personal project I'm iterating on,
-                I'm most motivated when the work has tangible impact.
+                HVAC distribution, fintech, legal tech, food distribution, education,
+                cloud computing, health and beauty, and EdTech. Help desk to sysadmin to platform
+                engineer to software engineer to Staff Engineer, with a detour through
+                teaching at a coding bootcamp. From 2021 to 2026, I ran MajorLinkx, a
+                consultancy that delivered custom ERPs, cloud migrations, mobile apps,
+                and AI infrastructure for small and mid-size businesses.
               </motion.p>
 
               <motion.p
@@ -135,13 +141,42 @@ function About() {
                 viewport={{ once: true }}
               >
                 <span className="text-textOrange">
-                  Today, my focus is on engineering, platform-level
-                  architecture, and building my own products.
-                </span>{" "}
-                I spend my time designing scalable systems, mentoring engineers,
-                and turning ideas into working software. Outside of work, I'm a
-                fan of sports, music, and exploring new technologies that push
-                the craft forward.
+                  Today I am focused on four things.
+                </span>
+                <ul className="mt-3 flex flex-col gap-2 text-sm text-textDark">
+                  <li className="flex gap-2">
+                    <span className="text-textOrange mt-0.5 shrink-0">&#9656;</span>
+                    <span>
+                      <span className="text-textLight font-semibold">Infrastructure</span>{" "}
+                      Running local AI inference on a segmented network with an
+                      NVIDIA DGX Spark.
+                    </span>
+                  </li>
+                  <li className="flex gap-2">
+                    <span className="text-textOrange mt-0.5 shrink-0">&#9656;</span>
+                    <span>
+                      <span className="text-textLight font-semibold">Agentic Engineering</span>{" "}
+                      Building AI agent systems that handle real work, also known
+                      as harness engineering.
+                    </span>
+                  </li>
+                  <li className="flex gap-2">
+                    <span className="text-textOrange mt-0.5 shrink-0">&#9656;</span>
+                    <span>
+                      <span className="text-textLight font-semibold">Systems Architecture</span>{" "}
+                      Designing and scaling systems that handle security,
+                      compliance, and operational resilience.
+                    </span>
+                  </li>
+                  <li className="flex gap-2">
+                    <span className="text-textOrange mt-0.5 shrink-0">&#9656;</span>
+                    <span>
+                      <span className="text-textLight font-semibold">Programming</span>{" "}
+                      Keeping my skills sharp to refine and evaluate AI output.
+                      If you cannot evaluate it, how do you know it is right?
+                    </span>
+                  </li>
+                </ul>
               </motion.p>
 
               <motion.p
