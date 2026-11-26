@@ -19,7 +19,7 @@ function Majorlinkx() {
         </span>
       </h3>
       <p className="text-sm mt-1 font-medium text-textDark">
-        Jun 2021 - Present{" "}
+        Jun 2021 - Nov 2026
       </p>
       <ul className="mt-6 flex flex-col gap-3">
         <li className="text-base flex gap-2 text-textLight">
@@ -27,10 +27,10 @@ function Majorlinkx() {
             <TiArrowForward />{" "}
           </span>
           <span>
-            Majorlinkx is a dev agency that builds custom technical solutions
-            for small to medium size businesses. We have implemented solutions
-            in multiple industries including Music, Beauty Salons, Hospitality,
-            Retailers and E-commerce.{" "}
+            MajorLinkx is a development consultancy that delivers custom ERPs,
+            cloud migrations, mobile apps, and AI infrastructure for small and
+            mid-size businesses. Clients span food distribution, fitness,
+            hospitality, beauty, and home services.{" "}
             <span className="text-textOrange">
               <a href="https://majorlinkx.com/" target="_blank">
                 Learn More
@@ -52,13 +52,13 @@ function Majorlinkx() {
           </span>
           <span className="flex flex-col gap-2 ">
             <p>
-              - Architect and develop full-stack applications using modern frameworks and cloud infrastructure
+              - Built a custom ERP covering finance, internal operations, logistics, and manufacturing workflows for a food distribution company
             </p>
             <p>
-              - Implement integrations with third parties such as Stripe, Twilio, and various APIs
+              - Led an AWS migration that reduced monthly infrastructure costs by 68%
             </p>
             <p>
-              - Design and manage database migrations, API development, and cloud deployments using infrastructure as code
+              - Built websites and digital platforms for 10+ small businesses across fitness, hospitality, beauty, and home services
             </p>
           </span>
         </li>
