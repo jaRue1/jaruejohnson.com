@@ -1,7 +1,7 @@
-/* eslint-disable react/no-unescaped-entities */
 import React from "react"
 import { motion } from "framer-motion"
 import { TiArrowForward } from "react-icons/ti"
+
 function AwsCert() {
   return (
     <motion.div
@@ -10,78 +10,137 @@ function AwsCert() {
       transition={{ duration: 0.1 }}
     >
       <h3 className="flex gap-1 font-medium text-xl font-titleFont xs:text-xs sm:text-base sm:items-center sml:text-xl">
-        AWS Certified Developer{" "}
-        <span className="text-textOrange tracking-wide">
-          <a
-            href="https://www.credly.com/badges/71b8fb33-2255-4c0c-bc47-d62aa2fe1b9b/linked_in_profile"
-            target="_blank"
-          >
-            @Credly
-          </a>
-        </span>
+        Certifications
       </h3>
       <p className="text-sm mt-1 font-medium text-textDark">
-        Dec 2022 - Dec 2025{" "}
+        Professional credentials
       </p>
-      <ul className="mt-6 flex flex-col gap-3">
+
+      {/* Earned */}
+      <p className="mt-6 text-xs uppercase tracking-wider text-textOrange/70 font-semibold">
+        Earned
+      </p>
+      <ul className="mt-3 flex flex-col gap-3">
         <li className="text-base flex gap-2 text-textLight">
           <span className="text-textOrange mt-1">
-            <TiArrowForward />{" "}
+            <TiArrowForward />
           </span>
           <span>
-            AWS Certified Developer Associate, I earned this certification by
-            having a comprehensive understanding of application life-cycle
-            management. I demonstrated proficiency in writing applications with
-            AWS service APIs, the AWS CLI, using SDKs, containers and deploying
-            applications via CI/CD pipeline.{" "}
-            <span className="text-textOrange">
+            <span className="font-semibold">AWS Certified Developer Associate</span>
+            <span className="ml-2 text-xs px-2 py-0.5 rounded-full border border-textOrange/40 text-textOrange">
+              Expired Dec 2025
+            </span>
+            <br />
+            <span className="text-textDark text-sm">
+              AWS service APIs, CLI, SDKs, containers, and CI/CD pipelines.
+              Renewing as Solutions Architect Associate.{" "}
               <a
-                href="https://aws.amazon.com/certification/certified-developer-associate/#:~:text=AWS%20Certified%20Developer%20%2D%20Associate%20showcases,based%20applications%20by%20using%20AWS."
+                href="https://www.credly.com/badges/71b8fb33-2255-4c0c-bc47-d62aa2fe1b9b/linked_in_profile"
                 target="_blank"
+                className="text-textOrange hover:underline"
               >
-                Learn More
+                View on Credly
               </a>
             </span>
           </span>
         </li>
-        <li className="text-base flex gap-2 text-textLight">
+      </ul>
+
+      {/* Divider */}
+      <div className="my-6 w-full h-[1px] bg-gradient-to-r from-transparent via-textDark/30 to-transparent" />
+
+      {/* Planned */}
+      <p className="text-xs uppercase tracking-wider text-textDark font-semibold">
+        Planned
+      </p>
+      <ul className="mt-3 flex flex-col gap-3">
+        <li className="text-base flex gap-2 text-textLight/80">
           <span className="text-textOrange mt-1">
-            <TiArrowForward />{" "}
-          </span>
-          <span className="flex flex-col gap-2 ">
-            <p>
-              - Application Development and Deployment: I can design, build, and
-              deploy scalable, secure applications on the AWS platform.
-            </p>
-            <p>
-              - Serverless Applications: I can create and manage serverless
-              applications using services like AWS Lambda and API Gateway,
-              thereby reducing the need for server management.
-            </p>
-            <p>
-              - Database Management: I have the knowledge to work with AWS
-              databases such as Amazon RDS, DynamoDB, and Aurora. I can design
-              and maintain these databases, ensuring optimal performance, and
-              security.
-            </p>
-            <p>
-              - Performance Optimization and Troubleshooting: I am capable of
-              optimizing the performance of AWS applications and services. I can
-              also diagnose and troubleshoot issues, using services like AWS
-              CloudWatch, to ensure smooth operations.
-            </p>
-          </span>
-        </li>
-        <li className="text-base flex gap-2 text-textLight">
-          <span className="text-textOrange mt-1">
-            <TiArrowForward />{" "}
+            <TiArrowForward />
           </span>
           <span>
-            Some of the technologies / services I became proficient in while
-            working here are{" "}
-            <span className="text-textOrange">
-              Python · JavaScript · S3 · Route53 · CloudFront · RDS · ECS · ECR
-              · EC2 · Lambda · SNS · SQS · API Gateway and more.
+            <span className="font-semibold text-textLight">
+              HashiCorp Terraform Associate (004)
+            </span>
+            <span className="ml-2 text-xs px-2 py-0.5 rounded-full border border-textDark/40 text-textDark">
+              Planned
+            </span>
+            <br />
+            <span className="text-textDark text-sm">
+              Infrastructure as Code certification covering Terraform workflows,
+              modules, state management, and provider configuration.
+            </span>
+          </span>
+        </li>
+        <li className="text-base flex gap-2 text-textLight/80">
+          <span className="text-textOrange mt-1">
+            <TiArrowForward />
+          </span>
+          <span>
+            <span className="font-semibold text-textLight">
+              AWS Solutions Architect Associate (SAA-C03)
+            </span>
+            <span className="ml-2 text-xs px-2 py-0.5 rounded-full border border-textDark/40 text-textDark">
+              Planned
+            </span>
+            <br />
+            <span className="text-textDark text-sm">
+              Cloud architecture design, high availability, security,
+              and cost optimization across AWS services.
+            </span>
+          </span>
+        </li>
+        <li className="text-base flex gap-2 text-textLight/80">
+          <span className="text-textOrange mt-1">
+            <TiArrowForward />
+          </span>
+          <span>
+            <span className="font-semibold text-textLight">
+              NVIDIA NCA-AIIO
+            </span>
+            <span className="ml-2 text-xs px-2 py-0.5 rounded-full border border-textDark/40 text-textDark">
+              Planned
+            </span>
+            <br />
+            <span className="text-textDark text-sm">
+              AI Infrastructure and Operations covering GPU clusters,
+              DGX systems, monitoring, and Kubernetes for AI workloads.
+            </span>
+          </span>
+        </li>
+        <li className="text-base flex gap-2 text-textLight/80">
+          <span className="text-textOrange mt-1">
+            <TiArrowForward />
+          </span>
+          <span>
+            <span className="font-semibold text-textLight">
+              AWS AI Practitioner (AIF-C01)
+            </span>
+            <span className="ml-2 text-xs px-2 py-0.5 rounded-full border border-textDark/40 text-textDark">
+              Planned
+            </span>
+            <br />
+            <span className="text-textDark text-sm">
+              Generative AI foundations, foundation models, responsible AI,
+              and security governance for AI solutions.
+            </span>
+          </span>
+        </li>
+        <li className="text-base flex gap-2 text-textLight/80">
+          <span className="text-textOrange mt-1">
+            <TiArrowForward />
+          </span>
+          <span>
+            <span className="font-semibold text-textLight">
+              NVIDIA NCP-AII
+            </span>
+            <span className="ml-2 text-xs px-2 py-0.5 rounded-full border border-textDark/40 text-textDark">
+              Planned
+            </span>
+            <br />
+            <span className="text-textDark text-sm">
+              AI Infrastructure Professional covering DGX system deployment,
+              cluster bring-up, verification, and GPU workload orchestration.
             </span>
           </span>
         </li>
